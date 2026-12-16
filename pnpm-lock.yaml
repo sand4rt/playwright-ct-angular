@@ -15,28 +15,28 @@ importers:
         version: 1.17.0(@angular-devkit/build-angular@17.3.7(@angular/compiler-cli@17.3.8(@angular/compiler@17.3.8)(supports-color@8.1.1)(typescript@5.4.3))(@types/express@4.17.22)(@types/node@22.15.24)(chokidar@3.6.0)(debug@4.4.1(supports-color@8.1.1))(supports-color@8.1.1)(typescript@5.4.3)(uglify-js@3.19.3))
       '@angular/animations':
         specifier: 17.3.8
-        version: 17.3.8(@angular/core@17.3.8)
+        version: 17.3.8(@angular/compiler@17.3.8)(@angular/core@20.3.28)(rxjs@7.8.1)(zone.js@0.14.5)
       '@angular/common':
         specifier: 17.3.8
-        version: 17.3.8(@angular/core@17.3.8)(rxjs@7.8.1)
+        version: 17.3.8(@angular/compiler@17.3.8)(@angular/core@20.3.28)(rxjs@7.8.1)(zone.js@0.14.5)
       '@angular/compiler':
         specifier: 17.3.8
-        version: 17.3.8(@angular/core@17.3.8)
+        version: 17.3.8(@angular/core@20.3.28)(rxjs@7.8.1)(zone.js@0.14.5)
       '@angular/core':
-        specifier: 17.3.8
-        version: 17.3.8(rxjs@7.8.1)(zone.js@0.14.5)
+        specifier: 20.3.28
+        version: 20.3.28(@angular/compiler@17.3.8)(rxjs@7.8.1)(zone.js@0.14.5)
       '@angular/forms':
         specifier: 17.3.8
-        version: 17.3.8(@angular/common@17.3.8(@angular/core@17.3.8)(rxjs@7.8.1))(@angular/core@17.3.8)(@angular/platform-browser@17.3.8(@angular/animations@17.3.8(@angular/core@17.3.8))(@angular/common@17.3.8(@angular/core@17.3.8)(rxjs@7.8.1))(@angular/core@17.3.8))(rxjs@7.8.1)
+        version: 17.3.8(@angular/common@17.3.8(@angular/compiler@17.3.8)(@angular/core@20.3.28)(rxjs@7.8.1)(zone.js@0.14.5))(@angular/compiler@17.3.8)(@angular/core@20.3.28)(@angular/platform-browser@17.3.8(@angular/animations@17.3.8(@angular/compiler@17.3.8)(@angular/core@20.3.28)(rxjs@7.8.1)(zone.js@0.14.5))(@angular/common@17.3.8(@angular/compiler@17.3.8)(@angular/core@20.3.28)(rxjs@7.8.1)(zone.js@0.14.5))(@angular/compiler@17.3.8)(@angular/core@20.3.28)(rxjs@7.8.1)(zone.js@0.14.5))(rxjs@7.8.1)(zone.js@0.14.5)
       '@angular/platform-browser':
         specifier: 17.3.8
-        version: 17.3.8(@angular/animations@17.3.8(@angular/core@17.3.8))(@angular/common@17.3.8(@angular/core@17.3.8)(rxjs@7.8.1))(@angular/core@17.3.8)
+        version: 17.3.8(@angular/animations@17.3.8(@angular/compiler@17.3.8)(@angular/core@20.3.28)(rxjs@7.8.1)(zone.js@0.14.5))(@angular/common@17.3.8(@angular/compiler@17.3.8)(@angular/core@20.3.28)(rxjs@7.8.1)(zone.js@0.14.5))(@angular/compiler@17.3.8)(@angular/core@20.3.28)(rxjs@7.8.1)(zone.js@0.14.5)
       '@angular/platform-browser-dynamic':
         specifier: 17.3.8
-        version: 17.3.8(@angular/common@17.3.8(@angular/core@17.3.8)(rxjs@7.8.1))(@angular/compiler@17.3.8)(@angular/core@17.3.8)(@angular/platform-browser@17.3.8(@angular/animations@17.3.8(@angular/core@17.3.8))(@angular/common@17.3.8(@angular/core@17.3.8)(rxjs@7.8.1))(@angular/core@17.3.8))
+        version: 17.3.8(@angular/common@17.3.8(@angular/compiler@17.3.8)(@angular/core@20.3.28)(rxjs@7.8.1)(zone.js@0.14.5))(@angular/compiler@17.3.8)(@angular/core@20.3.28)(@angular/platform-browser@17.3.8(@angular/animations@17.3.8(@angular/compiler@17.3.8)(@angular/core@20.3.28)(rxjs@7.8.1)(zone.js@0.14.5))(@angular/common@17.3.8(@angular/compiler@17.3.8)(@angular/core@20.3.28)(rxjs@7.8.1)(zone.js@0.14.5))(@angular/compiler@17.3.8)(@angular/core@20.3.28)(rxjs@7.8.1)(zone.js@0.14.5))(rxjs@7.8.1)(zone.js@0.14.5)
       '@angular/router':
         specifier: 17.3.8
-        version: 17.3.8(@angular/common@17.3.8(@angular/core@17.3.8)(rxjs@7.8.1))(@angular/core@17.3.8)(@angular/platform-browser@17.3.8(@angular/animations@17.3.8(@angular/core@17.3.8))(@angular/common@17.3.8(@angular/core@17.3.8)(rxjs@7.8.1))(@angular/core@17.3.8))(rxjs@7.8.1)
+        version: 17.3.8(@angular/common@17.3.8(@angular/compiler@17.3.8)(@angular/core@20.3.28)(rxjs@7.8.1)(zone.js@0.14.5))(@angular/compiler@17.3.8)(@angular/core@20.3.28)(@angular/platform-browser@17.3.8(@angular/animations@17.3.8(@angular/compiler@17.3.8)(@angular/core@20.3.28)(rxjs@7.8.1)(zone.js@0.14.5))(@angular/common@17.3.8(@angular/compiler@17.3.8)(@angular/core@20.3.28)(rxjs@7.8.1)(zone.js@0.14.5))(@angular/compiler@17.3.8)(@angular/core@20.3.28)(rxjs@7.8.1)(zone.js@0.14.5))(rxjs@7.8.1)(zone.js@0.14.5)
       rxjs:
         specifier: 7.8.1
         version: 7.8.1
@@ -74,10 +74,10 @@ importers:
         version: 20.3.11
       '@angular/core':
         specifier: ^20.3.11
-        version: 20.3.11(@angular/compiler@20.3.11)(rxjs@7.8.2)
+        version: 20.3.28(@angular/compiler@20.3.11)(rxjs@7.8.2)
       '@angular/platform-browser-dynamic':
         specifier: ^20.3.11
-        version: 20.3.11(@angular/common@20.3.11(@angular/core@20.3.11)(rxjs@7.8.2))(@angular/compiler@20.3.11)(@angular/core@20.3.11)(@angular/platform-browser@20.3.11(@angular/common@20.3.11(@angular/core@20.3.11)(rxjs@7.8.2))(@angular/core@20.3.11))
+        version: 20.3.11(@angular/common@20.3.11(@angular/compiler@20.3.11)(@angular/core@20.3.28)(rxjs@7.8.2))(@angular/compiler@20.3.11)(@angular/core@20.3.28)(@angular/platform-browser@20.3.11(@angular/common@20.3.11(@angular/compiler@20.3.11)(@angular/core@20.3.28)(rxjs@7.8.2))(@angular/compiler@20.3.11)(@angular/core@20.3.28)(rxjs@7.8.2))(rxjs@7.8.2)
       '@semantic-release/commit-analyzer':
         specifier: 13.0.1
         version: 13.0.1(semantic-release@25.0.7(supports-color@8.1.1)(typescript@7.0.2))(supports-color@8.1.1)
@@ -255,18 +255,11 @@ packages:
     resolution: {integrity: sha512-3O0iMPttD8a4QQQrjVfIjboiZZ17ErkZuqK8BXJBTn2rplpkq1m3kVhgsmzN2OANRR05GF9Ed1dTf8ycTrO1yg==}
     engines: {node: ^20.19.0 || ^22.12.0 || >=24.0.0}
 
-  '@angular/core@17.3.8':
-    resolution: {integrity: sha512-+tUQ+B1yVvNbczzaWBCgJWWIgZ2z+GVJWu+UNOHHWzdqD8qpXjuIkDfnhyLNeGvvXgsqey4u6ApFf2SoFYLjuA==}
-    engines: {node: ^18.13.0 || >=20.9.0}
-    peerDependencies:
-      rxjs: ^6.5.3 || ^7.4.0
-      zone.js: ~0.14.0
-
-  '@angular/core@20.3.11':
-    resolution: {integrity: sha512-tOXlxG0SI9Yy1b/ntGyBahfffDpFg7vAbAt+9riOb5ZZ8GYyyOzg78Lqa/lrdBVEG0PXdDjEa0MV93qCyqwYlg==}
+  '@angular/core@20.3.28':
+    resolution: {integrity: sha512-R28TMoEr+mBUswemFWZdHAuK2WDSs+6eYFBg6XrBmlMlmG4YkWeNFxRbJNYDkF8RH+fpguS+iUH63yLpts22dA==}
     engines: {node: ^20.19.0 || ^22.12.0 || >=24.0.0}
     peerDependencies:
-      '@angular/compiler': 20.3.11
+      '@angular/compiler': 20.3.28
       rxjs: ^6.5.3 || ^7.4.0
       zone.js: ~0.15.0
     peerDependenciesMeta:
@@ -5723,10 +5716,14 @@ snapshots:
     transitivePeerDependencies:
       - chokidar
 
-  '@angular/animations@17.3.8(@angular/core@17.3.8)':
+  '@angular/animations@17.3.8(@angular/compiler@17.3.8)(@angular/core@20.3.28)(rxjs@7.8.1)(zone.js@0.14.5)':
     dependencies:
-      '@angular/core': 17.3.8(rxjs@7.8.1)(zone.js@0.14.5)
+      '@angular/core': 20.3.28(@angular/compiler@17.3.8)(rxjs@7.8.1)(zone.js@0.14.5)
       tslib: 2.6.2
+    transitivePeerDependencies:
+      - '@angular/compiler'
+      - rxjs
+      - zone.js
 
   '@angular/cli@17.3.7(chokidar@3.6.0)(supports-color@8.1.1)':
     dependencies:
@@ -5753,21 +5750,26 @@ snapshots:
       - chokidar
       - supports-color
 
-  '@angular/common@17.3.8(@angular/core@17.3.8)(rxjs@7.8.1)':
+  '@angular/common@17.3.8(@angular/compiler@17.3.8)(@angular/core@20.3.28)(rxjs@7.8.1)(zone.js@0.14.5)':
     dependencies:
-      '@angular/core': 17.3.8(rxjs@7.8.1)(zone.js@0.14.5)
+      '@angular/core': 20.3.28(@angular/compiler@17.3.8)(rxjs@7.8.1)(zone.js@0.14.5)
       rxjs: 7.8.1
       tslib: 2.6.2
+    transitivePeerDependencies:
+      - '@angular/compiler'
+      - zone.js
 
-  '@angular/common@20.3.11(@angular/core@20.3.11)(rxjs@7.8.2)':
+  '@angular/common@20.3.11(@angular/compiler@20.3.11)(@angular/core@20.3.28)(rxjs@7.8.2)':
     dependencies:
-      '@angular/core': 20.3.11(@angular/compiler@20.3.11)(rxjs@7.8.2)
+      '@angular/core': 20.3.28(@angular/compiler@20.3.11)(rxjs@7.8.2)
       rxjs: 7.8.2
       tslib: 2.6.2
+    transitivePeerDependencies:
+      - '@angular/compiler'
 
   '@angular/compiler-cli@17.3.8(@angular/compiler@17.3.8)(supports-color@8.1.1)(typescript@5.4.3)':
     dependencies:
-      '@angular/compiler': 17.3.8(@angular/core@17.3.8)
+      '@angular/compiler': 17.3.8(@angular/core@20.3.28)(rxjs@7.8.1)(zone.js@0.14.5)
       '@babel/core': 7.23.9(supports-color@8.1.1)
       '@jridgewell/sourcemap-codec': 1.5.0
       chokidar: 3.6.0
@@ -5780,74 +5782,97 @@ snapshots:
     transitivePeerDependencies:
       - supports-color
 
-  '@angular/compiler@17.3.8(@angular/core@17.3.8)':
+  '@angular/compiler@17.3.8(@angular/core@20.3.28)(rxjs@7.8.1)(zone.js@0.14.5)':
     dependencies:
       tslib: 2.6.2
     optionalDependencies:
-      '@angular/core': 17.3.8(rxjs@7.8.1)(zone.js@0.14.5)
+      '@angular/core': 20.3.28(@angular/compiler@17.3.8)(rxjs@7.8.1)(zone.js@0.14.5)
+    transitivePeerDependencies:
+      - rxjs
+      - zone.js
 
   '@angular/compiler@20.3.11':
     dependencies:
       tslib: 2.6.2
 
-  '@angular/core@17.3.8(rxjs@7.8.1)(zone.js@0.14.5)':
+  '@angular/core@20.3.28(@angular/compiler@17.3.8)(rxjs@7.8.1)(zone.js@0.14.5)':
     dependencies:
       rxjs: 7.8.1
       tslib: 2.6.2
+    optionalDependencies:
+      '@angular/compiler': 17.3.8(@angular/core@20.3.28)(rxjs@7.8.1)(zone.js@0.14.5)
       zone.js: 0.14.5
 
-  '@angular/core@20.3.11(@angular/compiler@20.3.11)(rxjs@7.8.2)':
+  '@angular/core@20.3.28(@angular/compiler@20.3.11)(rxjs@7.8.2)':
     dependencies:
       rxjs: 7.8.2
       tslib: 2.6.2
     optionalDependencies:
       '@angular/compiler': 20.3.11
 
-  '@angular/forms@17.3.8(@angular/common@17.3.8(@angular/core@17.3.8)(rxjs@7.8.1))(@angular/core@17.3.8)(@angular/platform-browser@17.3.8(@angular/animations@17.3.8(@angular/core@17.3.8))(@angular/common@17.3.8(@angular/core@17.3.8)(rxjs@7.8.1))(@angular/core@17.3.8))(rxjs@7.8.1)':
+  '@angular/forms@17.3.8(@angular/common@17.3.8(@angular/compiler@17.3.8)(@angular/core@20.3.28)(rxjs@7.8.1)(zone.js@0.14.5))(@angular/compiler@17.3.8)(@angular/core@20.3.28)(@angular/platform-browser@17.3.8(@angular/animations@17.3.8(@angular/compiler@17.3.8)(@angular/core@20.3.28)(rxjs@7.8.1)(zone.js@0.14.5))(@angular/common@17.3.8(@angular/compiler@17.3.8)(@angular/core@20.3.28)(rxjs@7.8.1)(zone.js@0.14.5))(@angular/compiler@17.3.8)(@angular/core@20.3.28)(rxjs@7.8.1)(zone.js@0.14.5))(rxjs@7.8.1)(zone.js@0.14.5)':
     dependencies:
-      '@angular/common': 17.3.8(@angular/core@17.3.8)(rxjs@7.8.1)
-      '@angular/core': 17.3.8(rxjs@7.8.1)(zone.js@0.14.5)
-      '@angular/platform-browser': 17.3.8(@angular/animations@17.3.8(@angular/core@17.3.8))(@angular/common@17.3.8(@angular/core@17.3.8)(rxjs@7.8.1))(@angular/core@17.3.8)
+      '@angular/common': 17.3.8(@angular/compiler@17.3.8)(@angular/core@20.3.28)(rxjs@7.8.1)(zone.js@0.14.5)
+      '@angular/core': 20.3.28(@angular/compiler@17.3.8)(rxjs@7.8.1)(zone.js@0.14.5)
+      '@angular/platform-browser': 17.3.8(@angular/animations@17.3.8(@angular/compiler@17.3.8)(@angular/core@20.3.28)(rxjs@7.8.1)(zone.js@0.14.5))(@angular/common@17.3.8(@angular/compiler@17.3.8)(@angular/core@20.3.28)(rxjs@7.8.1)(zone.js@0.14.5))(@angular/compiler@17.3.8)(@angular/core@20.3.28)(rxjs@7.8.1)(zone.js@0.14.5)
       rxjs: 7.8.1
       tslib: 2.6.2
+    transitivePeerDependencies:
+      - '@angular/compiler'
+      - zone.js
 
-  '@angular/platform-browser-dynamic@17.3.8(@angular/common@17.3.8(@angular/core@17.3.8)(rxjs@7.8.1))(@angular/compiler@17.3.8)(@angular/core@17.3.8)(@angular/platform-browser@17.3.8(@angular/animations@17.3.8(@angular/core@17.3.8))(@angular/common@17.3.8(@angular/core@17.3.8)(rxjs@7.8.1))(@angular/core@17.3.8))':
+  '@angular/platform-browser-dynamic@17.3.8(@angular/common@17.3.8(@angular/compiler@17.3.8)(@angular/core@20.3.28)(rxjs@7.8.1)(zone.js@0.14.5))(@angular/compiler@17.3.8)(@angular/core@20.3.28)(@angular/platform-browser@17.3.8(@angular/animations@17.3.8(@angular/compiler@17.3.8)(@angular/core@20.3.28)(rxjs@7.8.1)(zone.js@0.14.5))(@angular/common@17.3.8(@angular/compiler@17.3.8)(@angular/core@20.3.28)(rxjs@7.8.1)(zone.js@0.14.5))(@angular/compiler@17.3.8)(@angular/core@20.3.28)(rxjs@7.8.1)(zone.js@0.14.5))(rxjs@7.8.1)(zone.js@0.14.5)':
     dependencies:
-      '@angular/common': 17.3.8(@angular/core@17.3.8)(rxjs@7.8.1)
-      '@angular/compiler': 17.3.8(@angular/core@17.3.8)
-      '@angular/core': 17.3.8(rxjs@7.8.1)(zone.js@0.14.5)
-      '@angular/platform-browser': 17.3.8(@angular/animations@17.3.8(@angular/core@17.3.8))(@angular/common@17.3.8(@angular/core@17.3.8)(rxjs@7.8.1))(@angular/core@17.3.8)
+      '@angular/common': 17.3.8(@angular/compiler@17.3.8)(@angular/core@20.3.28)(rxjs@7.8.1)(zone.js@0.14.5)
+      '@angular/compiler': 17.3.8(@angular/core@20.3.28)(rxjs@7.8.1)(zone.js@0.14.5)
+      '@angular/core': 20.3.28(@angular/compiler@17.3.8)(rxjs@7.8.1)(zone.js@0.14.5)
+      '@angular/platform-browser': 17.3.8(@angular/animations@17.3.8(@angular/compiler@17.3.8)(@angular/core@20.3.28)(rxjs@7.8.1)(zone.js@0.14.5))(@angular/common@17.3.8(@angular/compiler@17.3.8)(@angular/core@20.3.28)(rxjs@7.8.1)(zone.js@0.14.5))(@angular/compiler@17.3.8)(@angular/core@20.3.28)(rxjs@7.8.1)(zone.js@0.14.5)
       tslib: 2.6.2
+    transitivePeerDependencies:
+      - rxjs
+      - zone.js
 
-  '@angular/platform-browser-dynamic@20.3.11(@angular/common@20.3.11(@angular/core@20.3.11)(rxjs@7.8.2))(@angular/compiler@20.3.11)(@angular/core@20.3.11)(@angular/platform-browser@20.3.11(@angular/common@20.3.11(@angular/core@20.3.11)(rxjs@7.8.2))(@angular/core@20.3.11))':
+  '@angular/platform-browser-dynamic@20.3.11(@angular/common@20.3.11(@angular/compiler@20.3.11)(@angular/core@20.3.28)(rxjs@7.8.2))(@angular/compiler@20.3.11)(@angular/core@20.3.28)(@angular/platform-browser@20.3.11(@angular/common@20.3.11(@angular/compiler@20.3.11)(@angular/core@20.3.28)(rxjs@7.8.2))(@angular/compiler@20.3.11)(@angular/core@20.3.28)(rxjs@7.8.2))(rxjs@7.8.2)':
     dependencies:
-      '@angular/common': 20.3.11(@angular/core@20.3.11)(rxjs@7.8.2)
+      '@angular/common': 20.3.11(@angular/compiler@20.3.11)(@angular/core@20.3.28)(rxjs@7.8.2)
       '@angular/compiler': 20.3.11
-      '@angular/core': 20.3.11(@angular/compiler@20.3.11)(rxjs@7.8.2)
-      '@angular/platform-browser': 20.3.11(@angular/common@20.3.11(@angular/core@20.3.11)(rxjs@7.8.2))(@angular/core@20.3.11)
+      '@angular/core': 20.3.28(@angular/compiler@20.3.11)(rxjs@7.8.2)
+      '@angular/platform-browser': 20.3.11(@angular/common@20.3.11(@angular/compiler@20.3.11)(@angular/core@20.3.28)(rxjs@7.8.2))(@angular/compiler@20.3.11)(@angular/core@20.3.28)(rxjs@7.8.2)
       tslib: 2.6.2
+    transitivePeerDependencies:
+      - rxjs
 
-  '@angular/platform-browser@17.3.8(@angular/animations@17.3.8(@angular/core@17.3.8))(@angular/common@17.3.8(@angular/core@17.3.8)(rxjs@7.8.1))(@angular/core@17.3.8)':
+  '@angular/platform-browser@17.3.8(@angular/animations@17.3.8(@angular/compiler@17.3.8)(@angular/core@20.3.28)(rxjs@7.8.1)(zone.js@0.14.5))(@angular/common@17.3.8(@angular/compiler@17.3.8)(@angular/core@20.3.28)(rxjs@7.8.1)(zone.js@0.14.5))(@angular/compiler@17.3.8)(@angular/core@20.3.28)(rxjs@7.8.1)(zone.js@0.14.5)':
     dependencies:
-      '@angular/common': 17.3.8(@angular/core@17.3.8)(rxjs@7.8.1)
-      '@angular/core': 17.3.8(rxjs@7.8.1)(zone.js@0.14.5)
+      '@angular/common': 17.3.8(@angular/compiler@17.3.8)(@angular/core@20.3.28)(rxjs@7.8.1)(zone.js@0.14.5)
+      '@angular/core': 20.3.28(@angular/compiler@17.3.8)(rxjs@7.8.1)(zone.js@0.14.5)
       tslib: 2.6.2
     optionalDependencies:
-      '@angular/animations': 17.3.8(@angular/core@17.3.8)
+      '@angular/animations': 17.3.8(@angular/compiler@17.3.8)(@angular/core@20.3.28)(rxjs@7.8.1)(zone.js@0.14.5)
+    transitivePeerDependencies:
+      - '@angular/compiler'
+      - rxjs
+      - zone.js
 
-  '@angular/platform-browser@20.3.11(@angular/common@20.3.11(@angular/core@20.3.11)(rxjs@7.8.2))(@angular/core@20.3.11)':
+  '@angular/platform-browser@20.3.11(@angular/common@20.3.11(@angular/compiler@20.3.11)(@angular/core@20.3.28)(rxjs@7.8.2))(@angular/compiler@20.3.11)(@angular/core@20.3.28)(rxjs@7.8.2)':
     dependencies:
-      '@angular/common': 20.3.11(@angular/core@20.3.11)(rxjs@7.8.2)
-      '@angular/core': 20.3.11(@angular/compiler@20.3.11)(rxjs@7.8.2)
+      '@angular/common': 20.3.11(@angular/compiler@20.3.11)(@angular/core@20.3.28)(rxjs@7.8.2)
+      '@angular/core': 20.3.28(@angular/compiler@20.3.11)(rxjs@7.8.2)
       tslib: 2.6.2
+    transitivePeerDependencies:
+      - '@angular/compiler'
+      - rxjs
 
-  '@angular/router@17.3.8(@angular/common@17.3.8(@angular/core@17.3.8)(rxjs@7.8.1))(@angular/core@17.3.8)(@angular/platform-browser@17.3.8(@angular/animations@17.3.8(@angular/core@17.3.8))(@angular/common@17.3.8(@angular/core@17.3.8)(rxjs@7.8.1))(@angular/core@17.3.8))(rxjs@7.8.1)':
+  '@angular/router@17.3.8(@angular/common@17.3.8(@angular/compiler@17.3.8)(@angular/core@20.3.28)(rxjs@7.8.1)(zone.js@0.14.5))(@angular/compiler@17.3.8)(@angular/core@20.3.28)(@angular/platform-browser@17.3.8(@angular/animations@17.3.8(@angular/compiler@17.3.8)(@angular/core@20.3.28)(rxjs@7.8.1)(zone.js@0.14.5))(@angular/common@17.3.8(@angular/compiler@17.3.8)(@angular/core@20.3.28)(rxjs@7.8.1)(zone.js@0.14.5))(@angular/compiler@17.3.8)(@angular/core@20.3.28)(rxjs@7.8.1)(zone.js@0.14.5))(rxjs@7.8.1)(zone.js@0.14.5)':
     dependencies:
-      '@angular/common': 17.3.8(@angular/core@17.3.8)(rxjs@7.8.1)
-      '@angular/core': 17.3.8(rxjs@7.8.1)(zone.js@0.14.5)
-      '@angular/platform-browser': 17.3.8(@angular/animations@17.3.8(@angular/core@17.3.8))(@angular/common@17.3.8(@angular/core@17.3.8)(rxjs@7.8.1))(@angular/core@17.3.8)
+      '@angular/common': 17.3.8(@angular/compiler@17.3.8)(@angular/core@20.3.28)(rxjs@7.8.1)(zone.js@0.14.5)
+      '@angular/core': 20.3.28(@angular/compiler@17.3.8)(rxjs@7.8.1)(zone.js@0.14.5)
+      '@angular/platform-browser': 17.3.8(@angular/animations@17.3.8(@angular/compiler@17.3.8)(@angular/core@20.3.28)(rxjs@7.8.1)(zone.js@0.14.5))(@angular/common@17.3.8(@angular/compiler@17.3.8)(@angular/core@20.3.28)(rxjs@7.8.1)(zone.js@0.14.5))(@angular/compiler@17.3.8)(@angular/core@20.3.28)(rxjs@7.8.1)(zone.js@0.14.5)
       rxjs: 7.8.1
       tslib: 2.6.2
+    transitivePeerDependencies:
+      - '@angular/compiler'
+      - zone.js
 
   '@babel/code-frame@7.27.1':
     dependencies:
