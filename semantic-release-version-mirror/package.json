@@ -10,6 +10,6 @@
     "semver": "7.8.6"
   },
   "peerDependencies": {
-    "semantic-release": "^24.2.5"
+    "semantic-release": "^26.0.3"
   }
 }
